@@ -211,11 +211,11 @@ body.scrolled .nav { border-color: var(--line); background: rgba(247, 243, 236, 
 .t-resize { grid-column: span 3; --a1: #1f9d55; --a2: #0b8f8a; --a3: #1f7fd6; --tb: linear-gradient(160deg, #effaf3, #e8f5f6); }
 .t-folders { grid-column: span 3; --a1: #e8892a; --a2: #f2671f; --a3: #e8456a; --tb: linear-gradient(160deg, #fff6ea, #ffeee6); }
 .t-library { grid-column: span 3; --a1: #2f6cf0; --a2: #1f9fd6; --a3: #0b8f8a; --tb: linear-gradient(160deg, #eef4ff, #eaf6fb); }
-.t-blocks {
+.t-google-home-automation-shortcuts {
   grid-column: span 3; --a1: #ffb35c; --a2: #ff8a8a; --a3: #c79bff; --tb: linear-gradient(165deg, #1d1838, #2c2150 60%, #3a2350);
   color: #f5f1ff;
 }
-.t-blocks .tile-copy p { color: rgba(245, 241, 255, .72); }
+.t-google-home-automation-shortcuts .tile-copy p { color: rgba(245, 241, 255, .72); }
 
 /* ---------- Glass and Hue: the same home in two looks ----------
    The two pictures, shown as they are: scaled to the frame, never cropped, nothing over them.
@@ -317,7 +317,7 @@ footer { background: var(--paper-2); border-top: 1px solid var(--line); padding:
 @media (max-width: 900px) {
   .trio { grid-template-columns: 1fr; gap: 22px; max-width: 520px; }
   .bento { grid-template-columns: 1fr 1fr; }
-  .t-resize, .t-folders, .t-library, .t-blocks { grid-column: span 1; }
+  .t-resize, .t-folders, .t-library, .t-google-home-automation-shortcuts { grid-column: span 1; }
   .more-grid { grid-template-columns: 1fr 1fr; }
   .privacy-inner { grid-template-columns: 1fr; text-align: center; }
   .privacy-copy > p:not(.lede):not(.eyebrow) { margin-left: auto; margin-right: auto; }
@@ -337,7 +337,7 @@ footer { background: var(--paper-2); border-top: 1px solid var(--line); padding:
   .stage-fold .dev.open { width: 82vw; }
   .fold-arrow { rotate: 90deg; }
   .bento { grid-template-columns: 1fr; gap: 14px; }
-  .t-resize, .t-folders, .t-library, .t-blocks { grid-column: auto; }
+  .t-resize, .t-folders, .t-library, .t-google-home-automation-shortcuts { grid-column: auto; }
   .tile { padding: 34px 22px 38px; border-radius: 28px; }
   .tile .dev.cover { width: 52vw; }
   .look .dev.open { width: 44vw; }
