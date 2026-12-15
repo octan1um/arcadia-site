@@ -754,3 +754,6 @@ footer { background: var(--paper-2); border-top: 1px solid var(--line); padding:
   .js .acc i, .js .pill, .js .more-grid .reveal h3::before { opacity: 1; transform: none; }
   .js .acc .a-ring { opacity: .32; }
 }
+
+/* This feature uses its actual native1080×2092 cover capture; keep the complete Settings screen. */
+.dev.cover.automation-cover .bz > img { aspect-ratio: 1080 / 2092; object-fit: contain; }
